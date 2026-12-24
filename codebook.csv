@@ -1,0 +1,68 @@
+﻿column_index,original_column_header,variable_code,factor_or_scale,english_description,notes
+1,序号,ID,,Sequential respondent number in the valid analysis sample,
+2,提交答卷时间,submit_time,,Original submission timestamp (YYYY/M/D H:MM:SS),
+3,所用时间,duration_sec,,Completion time in seconds,Responses under 90 s were excluded during data screening (N = 43 excluded from 539 total).
+4,来源,source_channel,,Survey response channel (original Chinese label values retained),
+5,来源详情,source_detail,,Response source detail (original Chinese label values retained),
+6,总分,total_score,,Total score recorded in the original survey export,
+7,Q7 总的来说，您认为在工作或生活中使用AI音乐生成工具是有价值的,Q7,F1 (Perceived usefulness),"Overall, you believe that using AI music-generation tools in work and life is valuable.",7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+8,Q8 掌握使用AI生成音乐的技能对您来说很重要,Q8,F1 (Perceived usefulness),Mastering the skills required to generate music with AI is important to you.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+9,Q9 您认为AI音乐生成工具可以帮您将创意转化为音乐片段,Q9,F1 (Perceived usefulness),You believe that AI music-generation tools can help you turn ideas into musical segments.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+10,Q10 您认为使用AI音乐生成工具对您学习音乐知识（如和声、曲式）有帮助,Q10,F1 (Perceived usefulness),"Using AI music-generation tools helps you learn music knowledge, such as harmony and musical form.",7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+11,Q11 它能有效打破您的创作瓶颈，为您提供灵感来源,Q11,F1 (Perceived usefulness),It can effectively break through your creative bottlenecks and provide inspiration.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+12,Q12 您认为AI生成的音乐风格是海量的、多样化的,Q12,F1 (Perceived usefulness),You believe that AI-generated music is diverse in style.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+13,因子1均值,F1_mean,F1 (Perceived usefulness),Mean score of F1 (Perceived usefulness) items,Arithmetic mean computed across the constituent items of the factor.
+14,Q14 即使您没有专业音乐背景，也能轻松地使用AI生成音乐工具,Q14,F2 (Perceived ease of use),"Even without a professional music background, you can use AI music-generation tools easily.",7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+15,Q18 您认为在使用时，从输入指令到获得音乐作品的整个过程是顺畅的,Q18,F2 (Perceived ease of use),The process from entering a prompt to obtaining a musical work is smooth.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+16,Q19 您可以随时随地使用AI生成音乐工具来制作音乐，而不受专业设备、演奏器材和场地限制,Q19,F2 (Perceived ease of use),"You can make music with an AI music-generation tool anytime and anywhere, without professional equipment, instruments, or venues.",7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+17,Q20 对您来说，学习使用这款AI生成音乐工具并不难,Q20,F2 (Perceived ease of use),Learning to use this AI music-generation tool is not difficult for you.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+18,Q21 对您来说，AI生成音乐工具是易于操作的,Q21,F2 (Perceived ease of use),The AI music-generation tool is easy for you to operate.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+19,因子2均值,F2_mean,F2 (Perceived ease of use),Mean score of F2 (Perceived ease of use) items,Arithmetic mean computed across the constituent items of the factor.
+20,Q15 您认为它在辅助您制作如视频、游戏等项目的背景音乐时，表现卓越,Q15,F3 (Performance expectancy),It performs well when helping you produce background music for projects such as videos and games.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+21,Q16 您认为使用AI音乐工具可以节省创作时间和精力,Q16,F3 (Performance expectancy),Using an AI music tool saves creative time and effort.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+22,Q17 您认为AI生成音乐拥有您无法企及的专业演奏水平,Q17,F3 (Performance expectancy),You believe that AI-generated music can reach a professional level that you cannot achieve yourself.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+23,因子3均值,F3_mean,F3 (Performance expectancy),Mean score of F3 (Performance expectancy) items,Arithmetic mean computed across the constituent items of the factor.
+24,Q22 您身边多数人对使用AI创作音乐持鼓励态度,Q22,F4 (Social incentives),Most people around you encourage the use of AI to create music.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+25,Q23 您认为当前的文化环境，使用AI生成音乐是时髦的,Q23,F4 (Social incentives),"In the current cultural environment, creating music with an AI text-to-music tool is fashionable.",7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+26,Q24 您认为在未来，使用AI辅助音乐创作会成为音乐行业的常态,Q24,F4 (Social incentives),You believe that using AI to assist music creation will become normal in the music industry.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+27,Q25 您注意到很多音乐圈权威人士、音乐人或博主都在使用AI工具辅助音乐制作,Q25,F4 (Social incentives),"You have noticed that many authoritative figures, musicians, and bloggers in the music community use AI tools to assist music production.",7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+28,Q38 使用AI生成音乐工具来体验不同的音乐风格和声音，让您感到充满趣味,Q38,F4 (Social incentives),Experiencing different musical styles and timbres with an AI music-generation tool is fun.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+29,Q39 当看到AI工具根据我的指令生成音乐时，您感到惊喜和兴奋,Q39,F4 (Social incentives),You feel surprised and excited when an AI tool generates music according to your prompt.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+30,Q40 使用AI工具辅助音乐创作，能使您感到满足,Q40,F4 (Social incentives),Assisting music creation with an AI tool makes you feel satisfied.,7-point Likert item; Positive evaluation; retained item wording in Chinese header.
+31,因子4均值,F4_mean,F4 (Social incentives),Mean score of F4 (Social incentives) items,Arithmetic mean computed across the constituent items of the factor.
+32,Q27 您认为AI生成的音乐缺乏“灵魂”和情感深度，听起来机械和模板化,Q27,F5 (Quality defects),You believe that AI-generated music lacks “soul” and emotional depth and sounds mechanical or formulaic.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+33,Q28 AI工具在细节处理上存在问题，如和声错误、节奏不稳、音质不佳,Q28,F5 (Quality defects),AI text-to-music tools often have problems when processing details.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+34,Q29 音乐的输出结果在结构上（如前奏、主歌、副歌的衔接）时常不连贯,Q29,F5 (Quality defects),"Musical works are often structurally incoherent, such as in transitions between the intro, verse, and chorus.",7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+35,Q30 AI音乐工具生成的人声或歌词（尤其对于中文）语义怪异,Q30,F5 (Quality defects),"The vocals or lyrics generated by AI music tools, especially in Chinese, are semantically incoherent.",7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+36,Q31 您对AI生成音乐的艺术性与真实性持怀疑态度,Q31,F5 (Quality defects),You are skeptical about the artistry and authenticity of AI-generated music.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+37,因子5均值,F5_mean,F5 (Quality defects),Mean score of F5 (Quality defects) items,Arithmetic mean computed across the constituent items of the factor.
+38,Q33 您觉得过度依赖AI会导致您的音乐创作能力下降,Q33,F6 (Usage barriers),You believe that excessive reliance on AI will cause your own music-creation ability to deteriorate.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+39,Q34 您认为AI的过度使用会导致大家的音乐风格出现严重的同质化,Q34,F6 (Usage barriers),You believe that overuse of AI will make everyone’s musical styles seriously homogeneous.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+40,Q42 您认为撰写有效的“提示词”来引导AI是一件很有挑战性的事,Q42,F6 (Usage barriers),You believe that writing effective prompts to guide AI is challenging.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+41,Q43 一些AI生成音乐工具的专业模式需要付费才能使用，这让您感到负担,Q43,F6 (Usage barriers),"The professional mode of some AI music-generation tools requires payment, which feels burdensome.",7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+42,Q44 为了获得高质量的生成内容，您需要反复尝试和修改，这很耗时,Q44,F6 (Usage barriers),Obtaining high-quality generated content requires repeated attempts and revisions and is very time-consuming.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+43,Q45 该工具对一些专业格式如MIDI的支持不足，限制了您的后续编辑,Q45,F6 (Usage barriers),"The tool provides insufficient support for professional formats such as MIDI, limiting your subsequent editing.",7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+44,因子6均值,F6_mean,F6 (Usage barriers),Mean score of F6 (Usage barriers) items,Arithmetic mean computed across the constituent items of the factor.
+45,Q35 您对使用AI工具生成的音乐作品独创性和版权归属感到担忧,Q35,F7 (Safety risks),You worry about the originality and copyright ownership of musical works generated with AI tools.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+46,Q36 您认为AI生成音乐工具始终无法正确理解和运用传统（民族）音乐文化,Q36,F7 (Safety risks),You believe that AI music-generation tools can never correctly understand and use traditional or ethnic music cultures.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+47,Q46 您对该工具的创作数据如何被使用和存储（数据安全问题）感到担忧,Q46,F7 (Safety risks),You worry about how your creative data will be used and stored by the tool.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+48,因子7均值,F7_mean,F7 (Safety risks),Mean score of F7 (Safety risks) items,Arithmetic mean computed across the constituent items of the factor.
+49,Q37 您认为AI生成的音乐始终无法真正替代人类创作者的价值,Q37,F8 (Identity anxiety),You believe that AI-generated music can never truly replace the value of human creators.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+50,Q47 您认识的专业音乐人对AI生成音乐工具持消极和抵触情绪,Q47,F8 (Identity anxiety),Professional musicians you know hold negative or rejecting attitudes toward AI music-generation tools.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+51,Q48 您感觉在“严肃”的音乐圈内，使用AI进行音乐创作不被视为真正的才华,Q48,F8 (Identity anxiety),You feel that creating music with AI is not regarded as genuine talent in the “serious” music community.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+52,Q49 您会担心他人对您使用AI创作的音乐作品评价不高,Q49,F8 (Identity anxiety),You worry that others will evaluate your AI-created musical works poorly.,7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+53,Q50 您的朋友、家人不理解您为什么要用AI来“制作”音乐，让您感到有点压力,Q50,F8 (Identity anxiety),"Family and friends do not understand why you use AI to “make” music, which creates some pressure for you.",7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+54,Q51 “真正的”、有价值的音乐应该是完全由人类创造的，使用AI工具就背离了这一初衷,Q51,F8 (Identity anxiety),"Music with genuine value should be created entirely by humans, and using AI tools departs from this original purpose.",7-point Likert item; Negative evaluation; retained item wording in Chinese header.
+55,因子8均值,F8_mean,F8 (Identity anxiety),Mean score of F8 (Identity anxiety) items,Arithmetic mean computed across the constituent items of the factor.
+56,V1您本身就是一个乐于拥抱新技术的人，即使还未使用，您也愿意尝试看看,V1,Values (openness to new technology),You are naturally willing to accept new technologies and are willing to try them even if you have not used them before.,7-point Likert item (values scale).
+57,V2您喜欢新技术带给您的惊喜感，总是寻找新的事物去体验,V2,Values (openness to new technology),You enjoy the surprises brought by new technologies and are always looking for new things to experience.,7-point Likert item (values scale).
+58,V3您很期待冒险尝试 AI 这种尚未成熟的新技术,V3,Values (openness to new technology),You are willing to take risks to try immature new technologies such as AI.,7-point Likert item (values scale).
+59,V价值观均值,V_mean,Values,Mean score of V1–V3 (values),
+60,AT1总的来说，您赞同使用 AI 生成音乐工具辅助音乐创作，并报以支持的态度,AT1,Attitude,You approve of using AI music-generation tools to assist music creation and hold a supportive attitude.,7-point Likert item (attitude scale).
+61,AT2总的来说，您认为使用 AI 生成音乐工具来辅助音乐创作是必要的,AT2,Attitude,You believe it is necessary to use AI music-generation tools to assist music creation.,7-point Likert item (attitude scale).
+62,AT3对您来说，使用 AI 生成音乐工具进行音乐创作是一个明智的举动,AT3,Attitude,"For you, creating music with the assistance of an AI music-generation tool is a wise choice.",7-point Likert item (attitude scale).
+63,AT态度均值,AT_mean,Attitude,Mean score of AT1–AT3 (attitude),
+64,ITU1您打算在未来继续使用该类工具,ITU1,Intention to use,You plan to continue using this type of tool in the future.,7-point Likert item (intention-to-use scale).
+65,ITU2您未来使用 AI 生成音乐工具的频率会增加,ITU2,Intention to use,You will increase your frequency of using AI music-generation tools in the future.,7-point Likert item (intention-to-use scale).
+66,ITU3您打算未来持续使用 AI 生成音乐工具辅助音乐制作,ITU3,Intention to use,You plan to continue using AI music-generation tools to assist music production.,7-point Likert item (intention-to-use scale).
+67,ITU使用意愿均值,ITU_mean,Intention to use,Mean score of ITU1–ITU3 (intention to use),
